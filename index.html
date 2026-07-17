@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lokesh Madhavan | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h2 class="logo">Portfolio</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#resume">Resume</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-text">
+
+<h1>Hello, I'm <span>Lokesh Madhavan</span></h1>
+
+<h3>Computer Science Engineer</h3>
+
+<p>Java Developer | Full Stack Learner | Web Developer</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/profile.jpg">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am a Computer Science Engineering student passionate about software development.
+
+I enjoy building websites and Java applications.
+
+Currently learning Full Stack Development and improving my problem-solving skills.
+
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill-box">
+
+<div>HTML</div>
+
+<div>CSS</div>
+
+<div>JavaScript</div>
+
+<div>Java</div>
+
+<div>Git</div>
+
+<div>Responsive Design</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Calculator</h3>
+
+<p>Professional Calculator using HTML CSS JavaScript.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Image Gallery</h3>
+
+<p>Responsive Gallery with Lightbox and Filters.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>Modern Personal Portfolio Website.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="resume">
+
+<h2>Resume</h2>
+
+<a href="resume.pdf" download class="btn">Download Resume</a>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email : yourmail@gmail.com</p>
+
+<p>Phone : +91 XXXXXXXXXX</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Lokesh Madhavan | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+  <style>
+  *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+background:#111827;
+padding:18px;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.logo{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px;
+}
+
+.hero-text{
+width:50%;
+}
+
+.hero-text h1{
+font-size:55px;
+}
+
+.hero-text span{
+color:#38bdf8;
+}
+
+.hero-image img{
+width:320px;
+border-radius:50%;
+border:5px solid #38bdf8;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#0284c7;
+transform:scale(1.05);
+}
+
+section{
+padding:100px 10%;
+}
+
+section h2{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+.skill-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill-box div{
+background:#1e293b;
+padding:20px;
+text-align:center;
+border-radius:10px;
+transition:.4s;
+}
+
+.skill-box div:hover{
+background:#38bdf8;
+transform:translateY(-8px);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+font-size:28px;
+margin-right:20px;
+color:white;
+transition:.4s;
+}
+
+.social a:hover{
+color:#38bdf8;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#111827;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-image img{
+margin-top:30px;
+width:220px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+  </style>
+  <script>
+  const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+
+sections.forEach(sec=>{
+
+const top=window.scrollY;
+
+const offset=sec.offsetTop-250;
+
+if(top>offset){
+
+sec.style.opacity="1";
+
+sec.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+sections.forEach(sec=>{
+
+sec.style.opacity="0";
+
+sec.style.transform="translateY(60px)";
+
+sec.style.transition="all 1s";
+
+});
+  </script>
+
+</body>
+
+</html>
